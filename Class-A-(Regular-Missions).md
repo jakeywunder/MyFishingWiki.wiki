@@ -10,7 +10,7 @@ AHFOLDER_H4sIAAAAAAAACu1dXW8cN7L9K3Pn5e4CKoMfxS+9KVrbMWAnhpXc4GKxD0WyKDU8mtb2zMT
 ```
 
 <details>
-<summary>### Click to expand and copy all Class A presets</summary>
+### <summary>Click to expand and copy all Class A presets</summary>
 
 ## A-1: Aquatic Inspection I (P.1)
 ```
