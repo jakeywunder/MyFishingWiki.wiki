@@ -1,5 +1,3 @@
-# Class A (Regular Missions)
-
 ## ⚠️ Disclaimer
 All Class A fishing missions involve **some degree of RNG**.  
 Presets marked **HEAVY RNG** are especially unreliable — expect frustrating, whimsical nonsense at times. You've been warned.
@@ -10,7 +8,7 @@ AHFOLDER_H4sIAAAAAAAACu1dXW8cN7L9K3Pn5e4CKoMfxS+9KVrbMWAnhpXc4GKxD0WyKDU8mtb2zMT
 ```
 
 <details>
-### <summary>Click to expand and copy all Class A presets</summary>
+<summary><strong>Click to expand and copy all Class A presets</strong></summary>
 
 ## A-1: Aquatic Inspection I (P.1)
 ```
